@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "home-inventory",
+    "name": "Home Inventory",
     "slug": "home-inventory",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,12 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "output": "single",
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "home-inventory"
   }
 }
